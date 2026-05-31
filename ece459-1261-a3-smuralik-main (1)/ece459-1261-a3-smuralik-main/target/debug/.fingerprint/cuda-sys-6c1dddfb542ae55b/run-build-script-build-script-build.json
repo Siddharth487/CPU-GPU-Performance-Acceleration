@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"","target":0,"profile":0,"path":0,"deps":[[17369641613441041667,"build_script_build",false,7789533647653182626]],"local":[{"RerunIfChanged":{"output":"debug/build/cuda-sys-6c1dddfb542ae55b/output","paths":["build.rs"]}}],"rustflags":[],"metadata":0,"config":0,"compile_kind":0}

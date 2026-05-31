@@ -1,0 +1,17 @@
+## Kernel Workings
+* Technical (5) : 4
+* Correctness(1.5): 1
+* Performance(1.5): 1.5
+
+
+## cuda.rs and Kernel Coordination
+* Memory Coordination(3) : 2.5
+* Execution Configuration(3): 2
+* Safety, Streams & Synchronization(2): 1.5
+
+## Clarity and Structure
+*Required Structure & Formatting(2) : 1.5
+*Writing Quality & Professionalism (2 ): 1.5
+
+## Comment
+	Technical section covers convolution/ReLU/output well and describes parallelization and reduction for the output layer, but thread/block indexing logic is only partially explained (mentions 10 blocks x 256 threads for output, but convolution and ReLU indexing is vague). Correctness: compare.py use is stated and multiple datasets/machines tested, but never acknowledges the bit-identical caveat or mentions double precision. Performance: timing numbers are read and interpreted well with a clear before/after comparison and explanation of why. Memory: host-to-device and device-to-host transfers described, intermediate buffers mentioned, but DeviceBuffer/DeviceBox/slice types are never named. Execution config: block/grid sizing mentioned for output kernel only, but the launch configuration tuple (grid, block, shared_mem, stream) is not referenced. Safety/Streams: streams are mentioned implicitly but stream.synchronize() is never discussed, and the need for unsafe is not addressed.

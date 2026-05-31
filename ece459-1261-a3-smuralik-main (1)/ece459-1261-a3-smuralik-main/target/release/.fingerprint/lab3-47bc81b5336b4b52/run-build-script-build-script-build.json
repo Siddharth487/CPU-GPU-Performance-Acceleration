@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"","target":0,"profile":0,"path":0,"deps":[[15566568581930754904,"build_script_build",false,7334888266417960658]],"local":[{"RerunIfChanged":{"output":"release/build/lab3-47bc81b5336b4b52/output","paths":["kernel/kernel.cu"]}}],"rustflags":[],"metadata":0,"config":0,"compile_kind":0}

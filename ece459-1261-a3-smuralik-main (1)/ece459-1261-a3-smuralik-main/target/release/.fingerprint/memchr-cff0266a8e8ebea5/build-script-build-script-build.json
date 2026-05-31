@@ -1,0 +1,1 @@
+{"rustc":12047664292709028906,"features":"[\"std\", \"use_std\"]","target":8188216131759486267,"profile":1680656715729475402,"path":17447545889269433987,"deps":[],"local":[{"CheckDepInfo":{"dep_info":"release/.fingerprint/memchr-cff0266a8e8ebea5/dep-build-script-build-script-build"}}],"rustflags":[],"metadata":2920040441970090600,"config":2202906307356721367,"compile_kind":0}
